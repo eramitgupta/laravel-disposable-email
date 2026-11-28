@@ -13,6 +13,12 @@
 
 </div>
 
+<!-- saas-laravel:start -->
+
+> Sponsored by [SaaS Laravel](https://saas-laravel.com/?utm_source=github&utm_medium=readme&utm_campaign=laravel-disposable-email), a Laravel 13 starter kit for multi-tenant SaaS apps with a database per tenant.
+
+<!-- saas-laravel:end -->
+
 Laravel Disposable Email Address Validator helps you detect and block temporary, disposable, and throwaway email addresses in your Laravel applications.
 
 Whether you're building a registration form, SaaS application, or lead generation system, the package helps prevent disposable email addresses from being used where genuine email addresses are needed.
@@ -181,6 +187,25 @@ I maintain this package as an open-source project and continue working on improv
 If it helps your project, consider giving it a [GitHub star](https://github.com/eramitgupta/laravel-disposable-email).
 
 It helps other Laravel developers discover the package.
+
+---
+
+<!-- saas-laravel:start -->
+
+## Sponsor
+
+<a href="https://saas-laravel.com/?utm_source=github&utm_medium=readme-banner&utm_campaign=laravel-disposable-email">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://saas-laravel.com/readme/sponsor-banner-dark.png">
+    <img src="https://saas-laravel.com/readme/sponsor-banner-light.png" alt="Sponsored by SaaS Laravel, a Laravel 13 multi-tenant SaaS starter kit" width="100%">
+  </picture>
+</a>
+
+This project is sponsored by **[SaaS Laravel](https://saas-laravel.com/?utm_source=github&utm_medium=readme&utm_campaign=laravel-disposable-email)**, a Laravel 13 starter kit for multi-tenant SaaS apps. Every customer gets their own database, with sign-in, roles and permissions and 17 languages already built, for Vue, React, Svelte or Livewire.
+
+If this package saves you time, a star on GitHub helps other developers find it.
+
+<!-- saas-laravel:end -->
 
 ---
 

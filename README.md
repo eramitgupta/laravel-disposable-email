@@ -13,12 +13,6 @@
 
 </div>
 
-<!-- saas-laravel:start -->
-
-> Sponsored by [SaaS Laravel](https://saas-laravel.com/?utm_source=github&utm_medium=readme&utm_campaign=laravel-disposable-email), a Laravel 13 starter kit for multi-tenant SaaS apps with a database per tenant.
-
-<!-- saas-laravel:end -->
-
 Laravel Disposable Email Address Validator helps you detect and block temporary, disposable, and throwaway email addresses in your Laravel applications.
 
 Whether you're building a registration form, SaaS application, or lead generation system, the package helps prevent disposable email addresses from being used where genuine email addresses are needed.

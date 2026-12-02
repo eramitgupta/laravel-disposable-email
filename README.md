@@ -19,7 +19,7 @@ Whether you're building a registration form, SaaS application, or lead generatio
 
 It works with Laravel's built-in validation system, supports runtime checks, and uses a regularly maintained domain blocklist without requiring an external email validation API.
 
-> **124,220+ known disposable email domains included**, with daily updates to the maintained blocklist.
+> **149,000+ known disposable email domains**, updated daily, so the exact count may go up or down slightly.
 
 <!-- saas-laravel:start -->
 
@@ -58,7 +58,7 @@ For validation examples and configuration options, check the [official documenta
 
 ## Features
 
-- 🔥 **124,220+ known disposable domains** already included
+- 🔥 **149,000+ known disposable domains** already included
 - 🔄 **Daily blocklist updates** through a self-maintained repository
 - 🧠 **Laravel validation rule** for form requests
 - 🛡️ **Optional RFC, DNS, spoof, and filter validation** modes

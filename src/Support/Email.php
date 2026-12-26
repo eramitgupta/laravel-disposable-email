@@ -592,7 +592,7 @@ class Email
             'wupics.com', 'wuuvo.com', 'wuzak.com', 'wuzup.net', 'wuzupmail.net', 'wwjmp.com', 'wwvk.ru', 'wwvk.store',
             'wwwnew.eu', 'wxnw.net', 'x24.com', 'xagloo.co', 'xagloo.com', 'xbaby69.top', 'xcode.ro', 'xcodes.net',
             'xcompress.com', 'xcoxc.com', 'xcpy.com', 'xemaps.com', 'xemne.com', 'xents.com', 'xepa.ru', 'xjoi.com',
-            'xkx.me', 'xl.cx', 'xmail.com', 'xmailer.be', 'xmaily.com', 'xn--9kq967o.com', 'xn--d-bga.net', 'xojxe.com',
+            'xkx.me', 'xl.cx', 'xmailer.be', 'xmaily.com', 'xn--9kq967o.com', 'xn--d-bga.net', 'xojxe.com',
             'xost.us', 'xoxox.cc', 'xperiae5.com', 'xrap.de', 'xrho.com', 'xvx.us', 'xww.ro', 'xxhamsterxx.ga',
             'xxi2.com', 'xxlocanto.us', 'xxolocanto.us', 'xxqx3802.com', 'xxvk.ru', 'xxvk.store', 'xy9ce.tk',
             'xylar.ru', 'xylar.store', 'xyzfree.net', 'xzsok.com', 'yabai-oppai.tk', 'yahmail.top', 'yahooproduct.net',
